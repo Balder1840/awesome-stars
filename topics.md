@@ -254,7 +254,6 @@
 - [sql-server](#sql-server)
 - [sqlite](#sqlite)
 - [stable-diffusion](#stable-diffusion)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [support](#support)
 - [svelte](#svelte)
@@ -3656,7 +3655,7 @@
 - [zHaytam/DynamicExpressions](https://github.com/zHaytam/DynamicExpressions) - A dynamic expression builder that can be used to dynamically sort and/or filter LINQ/EF queries
 - [mguinness/KestrelWAF](https://github.com/mguinness/KestrelWAF) - A basic WAF for the Kestrel web server.
 - [kdcllc/CronScheduler.AspNetCore](https://github.com/kdcllc/CronScheduler.AspNetCore) - A powerful Cron Jobs Scheduler for ASP.NET Core and .NET Core (2.x-8.x). Simplify the management of self-hosted and ASP.NET Core-based scheduled tasks with a flexible and reliable solution. Designed f
-- [jhgbrt/google-diff-match-patch-csharp](https://github.com/jhgbrt/google-diff-match-patch-csharp) - Evolution of the C# port of the google diff-match-patch implementation
+- [jhgbrt/diff-match-patch](https://github.com/jhgbrt/diff-match-patch) - Evolution of the C# port of the google diff-match-patch implementation
 - [google/diff-match-patch](https://github.com/google/diff-match-patch) - Diff Match Patch is a high-performance library in multiple languages that manipulates plain text.
 - [BlythMeister/google-diff-match-patch](https://github.com/BlythMeister/google-diff-match-patch) - Evolution of the C# port of the google diff-match-patch implementation
 - [conficient/BlazorDynamicScriptLoad](https://github.com/conficient/BlazorDynamicScriptLoad) - Demonstrate dynamic loading of a JavaScript library in Blazor
@@ -4975,15 +4974,6 @@
 
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Stable Diffusion web UI
 - [Sanster/IOPaint](https://github.com/Sanster/IOPaint) - Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures.
-
-## static-site-generator 
-
-- [vercel/next.js](https://github.com/vercel/next.js) - The React Framework
-- [nuxt/nuxt](https://github.com/nuxt/nuxt) - The full-stack Vue framework.
-- [jekyll/jekyll](https://github.com/jekyll/jekyll) - :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby
-- [gohugoio/hugo](https://github.com/gohugoio/hugo) - The world’s fastest framework for building websites.
-- [dotnet/docfx](https://github.com/dotnet/docfx) - Static site generator for .NET API documentation.
-- [mkdocs/mkdocs](https://github.com/mkdocs/mkdocs) - Project documentation with Markdown.
 
 ## statistics 
 
