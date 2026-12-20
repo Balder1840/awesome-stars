@@ -2118,7 +2118,7 @@
 - [chinmayagrawal775/forward_proxy](https://github.com/chinmayagrawal775/forward_proxy) - Forward Proxy Built using GO that you can use right in your system
 - [nadoo/glider](https://github.com/nadoo/glider) - glider is a forward proxy with multiple protocols support, and also a dns/dhcp server with ipset management features.
 - [coder/coder](https://github.com/coder/coder) - Secure environments for developers and their agents
-- [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) - 🦄🦄🦄AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。
+- [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) - 🦄 基于大语言模型的桌面智能分析工作台：A股/港股/美股/ETF/合约行情与专业 K 线分析，AI 智能体深度研究、每日复盘与盘前策略、15 路买卖点信号监控与预警推送、提示词回测，本地 REST + MCP 接入，数据全部保留在本地。支持 DeepSeek、Gemini、GLM、Kimi、Ollama 等主流模型与平台。
 - [apache/answer](https://github.com/apache/answer) - A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer.
 - [josexy/netstackgo](https://github.com/josexy/netstackgo) - An easy-to-use netstack, wrapped by gvisor and wireguard-go, which supports macOS/Linux/Windows.
 - [liupeidong0620/hummingbird](https://github.com/liupeidong0620/hummingbird) - A hummingbird(tun2websocket) powered by gVisor TCP/IP stack.
@@ -3450,7 +3450,7 @@
 - [looplj/axonhub](https://github.com/looplj/axonhub) - ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.
 - [dongyubin/Free-AppleId-Serve](https://github.com/dongyubin/Free-AppleId-Serve) - 2026年12月每日更新🚀苹果美区账号 APPLE ID🚀免费Shadowrocket（小火箭）共享账号,Quantumult X，圈x，stash，小火箭节点，🚀 免费订阅地址，🚀 免费节点，🚀 每天更新一次，共享节点，节点质量高可用，完全免费。免费clash订阅地址，免费翻墙，免费科学上网，免费梯子，免费ss/v2ray/trojan/clash节点,翻墙梯子，Openai ChatGPT,代
 - [songquanpeng/one-api](https://github.com/songquanpeng/one-api) - LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key 
-- [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) - 🦄🦄🦄AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。
+- [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) - 🦄 基于大语言模型的桌面智能分析工作台：A股/港股/美股/ETF/合约行情与专业 K 线分析，AI 智能体深度研究、每日复盘与盘前策略、15 路买卖点信号监控与预警推送、提示词回测，本地 REST + MCP 接入，数据全部保留在本地。支持 DeepSeek、Gemini、GLM、Kimi、Ollama 等主流模型与平台。
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - [xtekky/gpt4free](https://github.com/xtekky/gpt4free) - The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
 - [lencx/ChatGPT](https://github.com/lencx/ChatGPT) - ❄️ ChatGPT Desktop Application (Mac, Windows and Linux)
