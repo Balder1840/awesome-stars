@@ -3723,7 +3723,7 @@
 - [Chanzhaoyu/chatgpt-web](https://github.com/Chanzhaoyu/chatgpt-web) - 用 Express 和  Vue3 搭建的 ChatGPT 演示网页
 - [jc21/docker-registry-ui](https://github.com/jc21/docker-registry-ui) - 😎 A nice web interface for managing your Docker Registry images
 - [echarts-maps/echarts-mapmaker](https://github.com/echarts-maps/echarts-mapmaker) - :hammer: To manipulate the geojson maps for echarts usage. Stay tuned.
-- [mgravell/fast-member](https://github.com/mgravell/fast-member) - Automatically exported from code.google.com/p/fast-member
+- [mgravell/fast-member](https://github.com/mgravell/fast-member) - Because TypeDescriptor doesn't need to be slow
 - [tmenier/AsyncPoco](https://github.com/tmenier/AsyncPoco) - A long-"awaited" fully asynchronous PetaPoco fork
 - [Azure/azure-cosmos-dotnet-v3](https://github.com/Azure/azure-cosmos-dotnet-v3) - .NET SDK for Azure Cosmos DB for the core SQL API
 - [andygjp/ExpressionToSql](https://github.com/andygjp/ExpressionToSql) - Convert an Expression into a query string that works with Dapper.
